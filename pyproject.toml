@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "extremeoceanbench"
+version = "0.1.0"
+description = "Regional marine heatwave verification for ocean forecasts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+  "numpy>=1.26,<3",
+  "scipy>=1.11,<2",
+  "xarray>=2024.1",
+  "netCDF4>=1.6,<2",
+]
+
+[project.urls]
+Repository = "https://github.com/ziyuejiang80/ExtremeOceanBench"
+
+[project.scripts]
+extremeoceanbench = "extremeoceanbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
