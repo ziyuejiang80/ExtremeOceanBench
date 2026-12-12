@@ -1,2 +1,2 @@
 # ExtremeOceanBench
-ExtremeOceanBench: A benchmark for extreme ocean forecasting.
+ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models under Extreme Events.
